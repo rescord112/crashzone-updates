@@ -1,0 +1,32 @@
+{
+ "format": 1,
+ "version": "2026.12.19.1",
+ "datum": "19.12.2026",
+ "hinweis": "Erste Version mit Server-exe, Spielleitung als Gast und Update aus der Anwendung.",
+ "pakete": {
+  "engine": {
+   "datei": "crashzone-engine-2026.12.19.1.zip",
+   "sha256": "6e979a825344dd096b8c0801fbbe4cc1087a1011b3eeb2cfc1bfe8a121ae6c5c",
+   "groesse": 75105658,
+   "dateien": 3
+  },
+  "programm": {
+   "datei": "crashzone-programm-2026.12.19.1.zip",
+   "sha256": "acdaa4b80021f963ffec59ad04031126344d4b0385501890b0d3f185881b3fff",
+   "groesse": 16807188,
+   "dateien": 5
+  },
+  "modelle": {
+   "datei": "crashzone-modelle-2026.12.19.1.zip",
+   "sha256": "c11758e1c04f7726861f4b59524e53754f9215238153212017ac69e6170e6be0",
+   "groesse": 2514570,
+   "dateien": 420
+  },
+  "ton": {
+   "datei": "crashzone-ton-2026.12.19.1.zip",
+   "sha256": "9f9b6a11fb8e3a5fe7eba9304f30c69aa06d762675b02d68cac5bc11b8ea8e57",
+   "groesse": 12376623,
+   "dateien": 27
+  }
+ }
+}
