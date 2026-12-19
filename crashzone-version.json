@@ -1,29 +1,29 @@
 {
  "format": 1,
- "version": "2026.12.19.2",
+ "version": "2026.12.19.3",
  "datum": "19.12.2026",
- "hinweis": "Testlauf 19.12.: Kamera und Bedienung, Sichtbereich, Umgebung bis 3 km, neue Sounds.",
+ "hinweis": "Leitstelle neu: Arbeitsplatz mit Feldern (Einsätze, aktueller Einsatz, Statusmonitor, Karte, Krankenhäuser, Protokoll), verschiebbare Trennbalken. AAO neu gestaltet.",
  "pakete": {
   "engine": {
-   "datei": "crashzone-engine-2026.12.19.2.zip",
+   "datei": "crashzone-engine-2026.12.19.3.zip",
    "sha256": "6e979a825344dd096b8c0801fbbe4cc1087a1011b3eeb2cfc1bfe8a121ae6c5c",
    "groesse": 75105658,
    "dateien": 3
   },
   "programm": {
-   "datei": "crashzone-programm-2026.12.19.2.zip",
-   "sha256": "244191145d70b5b200cec3d8dcfebe43ed8a0e3410c7971138ac764d90f57308",
-   "groesse": 16837063,
+   "datei": "crashzone-programm-2026.12.19.3.zip",
+   "sha256": "37a9892f93c54221bb96335d8d59917a27ea30b49cae0f8df6e9f17b36a076dc",
+   "groesse": 16859759,
    "dateien": 5
   },
   "modelle": {
-   "datei": "crashzone-modelle-2026.12.19.2.zip",
+   "datei": "crashzone-modelle-2026.12.19.3.zip",
    "sha256": "c11758e1c04f7726861f4b59524e53754f9215238153212017ac69e6170e6be0",
    "groesse": 2514570,
    "dateien": 420
   },
   "ton": {
-   "datei": "crashzone-ton-2026.12.19.2.zip",
+   "datei": "crashzone-ton-2026.12.19.3.zip",
    "sha256": "9f9b6a11fb8e3a5fe7eba9304f30c69aa06d762675b02d68cac5bc11b8ea8e57",
    "groesse": 12376623,
    "dateien": 27
