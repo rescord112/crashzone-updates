@@ -1,29 +1,29 @@
 {
  "format": 1,
- "version": "2026.12.19.4",
+ "version": "2026.12.19.5",
  "datum": "19.12.2026",
- "hinweis": "Neu: Fehler melden aus dem Spiel (Knopf oben, Taste F9). Dazu Leitstellenplatz und AAO aus 2026.12.19.3.",
+ "hinweis": "Neu: Fehlermeldungen gehen jetzt online an das Crashzone-Team, auch wenn ihr ohne Felix spielt.",
  "pakete": {
   "engine": {
-   "datei": "crashzone-engine-2026.12.19.4.zip",
+   "datei": "crashzone-engine-2026.12.19.5.zip",
    "sha256": "6e979a825344dd096b8c0801fbbe4cc1087a1011b3eeb2cfc1bfe8a121ae6c5c",
    "groesse": 75105658,
    "dateien": 3
   },
   "programm": {
-   "datei": "crashzone-programm-2026.12.19.4.zip",
-   "sha256": "3447cd71b828a573f1e4f9f3c0dcd329df1e2d3cdf34ed447538af29640e6e9e",
-   "groesse": 16889683,
+   "datei": "crashzone-programm-2026.12.19.5.zip",
+   "sha256": "b41d0fdac7a21fa407eff7aa4a35957b01b0791ef0f48392f52e5725d308fe69",
+   "groesse": 16906900,
    "dateien": 5
   },
   "modelle": {
-   "datei": "crashzone-modelle-2026.12.19.4.zip",
+   "datei": "crashzone-modelle-2026.12.19.5.zip",
    "sha256": "c11758e1c04f7726861f4b59524e53754f9215238153212017ac69e6170e6be0",
    "groesse": 2514570,
    "dateien": 420
   },
   "ton": {
-   "datei": "crashzone-ton-2026.12.19.4.zip",
+   "datei": "crashzone-ton-2026.12.19.5.zip",
    "sha256": "9f9b6a11fb8e3a5fe7eba9304f30c69aa06d762675b02d68cac5bc11b8ea8e57",
    "groesse": 12376623,
    "dateien": 27
