@@ -1,29 +1,29 @@
 {
  "format": 1,
- "version": "2026.12.20.5",
+ "version": "2026.12.20.6",
  "datum": "20.12.2026",
- "hinweis": "Gasexplosion im Mehrfamilienhaus: echte Funkrufnamen, NEF und LNA an den richtigen Wachen, THW-Ausstattung, THW wird zuverlässig nachgefordert.",
+ "hinweis": "Gasexplosion im Mehrfamilienhaus: Umgebung bis 3 km in 3D, Tal wird nicht mehr von einer Grünfläche verdeckt.",
  "pakete": {
   "engine": {
-   "datei": "crashzone-engine-2026.12.20.5.zip",
+   "datei": "crashzone-engine-2026.12.20.6.zip",
    "sha256": "245aa57f5e9a82c6a8d0e359b4c3ef8ea8bd9102d988a822083c931f198ace06",
    "groesse": 75105644,
    "dateien": 3
   },
   "programm": {
-   "datei": "crashzone-programm-2026.12.20.5.zip",
-   "sha256": "dd66d1c6d7380d69d3a5cbfbb76747dd259de426449559a10b4d6132f330182d",
-   "groesse": 38118611,
+   "datei": "crashzone-programm-2026.12.20.6.zip",
+   "sha256": "128f9dbf02ddb0e954e3bf053ec529174ad35c6b00345e49282ee6788b0a970b",
+   "groesse": 43542606,
    "dateien": 6
   },
   "modelle": {
-   "datei": "crashzone-modelle-2026.12.20.5.zip",
+   "datei": "crashzone-modelle-2026.12.20.6.zip",
    "sha256": "9e1decf1b30a7fb2a5ca49045afaf249acf350c85174c3a506052551e82109ca",
    "groesse": 3718652,
    "dateien": 508
   },
   "ton": {
-   "datei": "crashzone-ton-2026.12.20.5.zip",
+   "datei": "crashzone-ton-2026.12.20.6.zip",
    "sha256": "9f9b6a11fb8e3a5fe7eba9304f30c69aa06d762675b02d68cac5bc11b8ea8e57",
    "groesse": 12376623,
    "dateien": 27
