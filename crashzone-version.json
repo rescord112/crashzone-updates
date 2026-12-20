@@ -1,29 +1,29 @@
 {
  "format": 1,
- "version": "2026.12.20.3",
+ "version": "2026.12.20.4",
  "datum": "20.12.2026",
- "hinweis": "Neue Namen: Unfall auf der Landstraße und Pfefferspray im Club. Das Programm heißt jetzt Crashzone.exe; die alte CrashzoneVersuch.exe startet es automatisch.",
+ "hinweis": "Neue Lage Gasexplosion im Mehrfamilienhaus (Verschüttete, Trümmer sperren Straßen), echte Funkrufnamen in Unfall auf der Landstraße und Pfefferspray im Club, neue Modelle.",
  "pakete": {
   "engine": {
-   "datei": "crashzone-engine-2026.12.20.3.zip",
+   "datei": "crashzone-engine-2026.12.20.4.zip",
    "sha256": "245aa57f5e9a82c6a8d0e359b4c3ef8ea8bd9102d988a822083c931f198ace06",
    "groesse": 75105644,
    "dateien": 3
   },
   "programm": {
-   "datei": "crashzone-programm-2026.12.20.3.zip",
-   "sha256": "51445915e08110da1170c735463457d5e733a357eefda6bffa8846772138fc02",
-   "groesse": 32901661,
+   "datei": "crashzone-programm-2026.12.20.4.zip",
+   "sha256": "536dd2f770ee2c92a0cd8ec12f2f3e31c6e87c87a201904c7e85868437c8a172",
+   "groesse": 38118040,
    "dateien": 6
   },
   "modelle": {
-   "datei": "crashzone-modelle-2026.12.20.3.zip",
-   "sha256": "c11758e1c04f7726861f4b59524e53754f9215238153212017ac69e6170e6be0",
-   "groesse": 2514570,
-   "dateien": 420
+   "datei": "crashzone-modelle-2026.12.20.4.zip",
+   "sha256": "9e1decf1b30a7fb2a5ca49045afaf249acf350c85174c3a506052551e82109ca",
+   "groesse": 3718652,
+   "dateien": 508
   },
   "ton": {
-   "datei": "crashzone-ton-2026.12.20.3.zip",
+   "datei": "crashzone-ton-2026.12.20.4.zip",
    "sha256": "9f9b6a11fb8e3a5fe7eba9304f30c69aa06d762675b02d68cac5bc11b8ea8e57",
    "groesse": 12376623,
    "dateien": 27
