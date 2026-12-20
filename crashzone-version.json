@@ -1,29 +1,29 @@
 {
  "format": 1,
- "version": "2026.12.19.7",
+ "version": "2026.12.19.8",
  "datum": "20.12.2026",
- "hinweis": "Neu: Fahrzeuge bewegen sich flüssig (Spielleitung und Browser, 2D und 3D), Sichtbereich auch für Fahrzeuge weit draußen (z. B. FuStW WHV an der Absperrung), Ton folgt der Kamera (Lautstärke und links/rechts nach Bildausschnitt).",
+ "hinweis": "Neu: Spielleitung mit Vorbereitung und Reiter „Eingreifen“ (Nachalarmieren, Nachforderungen erfüllen), Funkrufnamen im Programm, Zeitleiste mit Rücksprung, Meldungen zum Wegklicken, Lautstärkeregler, MANV-Knopf am Tisch, NEF kann die PAL leiten.",
  "pakete": {
   "engine": {
-   "datei": "crashzone-engine-2026.12.19.7.zip",
+   "datei": "crashzone-engine-2026.12.19.8.zip",
    "sha256": "6e979a825344dd096b8c0801fbbe4cc1087a1011b3eeb2cfc1bfe8a121ae6c5c",
    "groesse": 75105658,
    "dateien": 3
   },
   "programm": {
-   "datei": "crashzone-programm-2026.12.19.7.zip",
-   "sha256": "4a51ed8a9e96ed629cd48b6d6e2c48c9fd67dd24c7dc1fe914a4f651376ae45b",
-   "groesse": 16954501,
+   "datei": "crashzone-programm-2026.12.19.8.zip",
+   "sha256": "0b70a4279167dbcca2c1a881cc31ee59a4b70188d830a39a1a893c1f568a5853",
+   "groesse": 17031776,
    "dateien": 5
   },
   "modelle": {
-   "datei": "crashzone-modelle-2026.12.19.7.zip",
+   "datei": "crashzone-modelle-2026.12.19.8.zip",
    "sha256": "c11758e1c04f7726861f4b59524e53754f9215238153212017ac69e6170e6be0",
    "groesse": 2514570,
    "dateien": 420
   },
   "ton": {
-   "datei": "crashzone-ton-2026.12.19.7.zip",
+   "datei": "crashzone-ton-2026.12.19.8.zip",
    "sha256": "9f9b6a11fb8e3a5fe7eba9304f30c69aa06d762675b02d68cac5bc11b8ea8e57",
    "groesse": 12376623,
    "dateien": 27
