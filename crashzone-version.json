@@ -1,29 +1,29 @@
 {
  "format": 1,
- "version": "2026.12.20.9",
+ "version": "2026.12.20.10",
  "datum": "20.12.2026",
- "hinweis": "Teilnehmer und Zuschauer spielen in der exe statt im Browser, Patienten in 2D und 3D anklickbar, Grafikstufe Hoch mit Forward+.",
+ "hinweis": "Realistischere Streckenführung: Einbahnstraßen, Abbiegen, Tempo je Straße, Fahrzeuge fahren nicht mehr übereinander (Wuppertal neu gerechnet).",
  "pakete": {
   "engine": {
-   "datei": "crashzone-engine-2026.12.20.9.zip",
+   "datei": "crashzone-engine-2026.12.20.10.zip",
    "sha256": "245aa57f5e9a82c6a8d0e359b4c3ef8ea8bd9102d988a822083c931f198ace06",
    "groesse": 75105644,
    "dateien": 3
   },
   "programm": {
-   "datei": "crashzone-programm-2026.12.20.9.zip",
-   "sha256": "fcdd54015acde4ffd370d173994836902f31b2c5e20284973ddadd42901e4424",
-   "groesse": 43640376,
+   "datei": "crashzone-programm-2026.12.20.10.zip",
+   "sha256": "4a105addd4cb54b073ced7e74a67b7ff4de1c96ab0b269a8cc77077a803725d6",
+   "groesse": 43699738,
    "dateien": 6
   },
   "modelle": {
-   "datei": "crashzone-modelle-2026.12.20.9.zip",
+   "datei": "crashzone-modelle-2026.12.20.10.zip",
    "sha256": "9e1decf1b30a7fb2a5ca49045afaf249acf350c85174c3a506052551e82109ca",
    "groesse": 3718652,
    "dateien": 508
   },
   "ton": {
-   "datei": "crashzone-ton-2026.12.20.9.zip",
+   "datei": "crashzone-ton-2026.12.20.10.zip",
    "sha256": "9f9b6a11fb8e3a5fe7eba9304f30c69aa06d762675b02d68cac5bc11b8ea8e57",
    "groesse": 12376623,
    "dateien": 27
