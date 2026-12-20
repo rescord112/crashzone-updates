@@ -1,29 +1,29 @@
 {
  "format": 1,
- "version": "2026.12.20.2",
+ "version": "2026.12.20.3",
  "datum": "20.12.2026",
- "hinweis": "Der Masterschlüssel wird beim Beitreten als Spielleitung gemerkt.",
+ "hinweis": "Neue Namen: Unfall auf der Landstraße und Pfefferspray im Club. Das Programm heißt jetzt Crashzone.exe; die alte CrashzoneVersuch.exe startet es automatisch.",
  "pakete": {
   "engine": {
-   "datei": "crashzone-engine-2026.12.20.2.zip",
-   "sha256": "6e979a825344dd096b8c0801fbbe4cc1087a1011b3eeb2cfc1bfe8a121ae6c5c",
-   "groesse": 75105658,
+   "datei": "crashzone-engine-2026.12.20.3.zip",
+   "sha256": "245aa57f5e9a82c6a8d0e359b4c3ef8ea8bd9102d988a822083c931f198ace06",
+   "groesse": 75105644,
    "dateien": 3
   },
   "programm": {
-   "datei": "crashzone-programm-2026.12.20.2.zip",
-   "sha256": "68434e084a14d31ff56d4b1b801094bcff3a66ad4220cad460de9fa0c3088614",
-   "groesse": 32897024,
-   "dateien": 5
+   "datei": "crashzone-programm-2026.12.20.3.zip",
+   "sha256": "51445915e08110da1170c735463457d5e733a357eefda6bffa8846772138fc02",
+   "groesse": 32901661,
+   "dateien": 6
   },
   "modelle": {
-   "datei": "crashzone-modelle-2026.12.20.2.zip",
+   "datei": "crashzone-modelle-2026.12.20.3.zip",
    "sha256": "c11758e1c04f7726861f4b59524e53754f9215238153212017ac69e6170e6be0",
    "groesse": 2514570,
    "dateien": 420
   },
   "ton": {
-   "datei": "crashzone-ton-2026.12.20.2.zip",
+   "datei": "crashzone-ton-2026.12.20.3.zip",
    "sha256": "9f9b6a11fb8e3a5fe7eba9304f30c69aa06d762675b02d68cac5bc11b8ea8e57",
    "groesse": 12376623,
    "dateien": 27
