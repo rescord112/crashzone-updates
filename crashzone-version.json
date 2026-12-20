@@ -1,29 +1,29 @@
 {
  "format": 1,
- "version": "2026.12.19.8",
+ "version": "2026.12.20.1",
  "datum": "20.12.2026",
- "hinweis": "Neu: Spielleitung mit Vorbereitung und Reiter „Eingreifen“ (Nachalarmieren, Nachforderungen erfüllen), Funkrufnamen im Programm, Zeitleiste mit Rücksprung, Meldungen zum Wegklicken, Lautstärkeregler, MANV-Knopf am Tisch, NEF kann die PAL leiten.",
+ "hinweis": "Server gibt Speicher nach jedem Lagewechsel frei, Fahrzeuge stehen nicht mehr ineinander, amtliches Gelände und schärferer Boden rund um B210 und MuK.",
  "pakete": {
   "engine": {
-   "datei": "crashzone-engine-2026.12.19.8.zip",
+   "datei": "crashzone-engine-2026.12.20.1.zip",
    "sha256": "6e979a825344dd096b8c0801fbbe4cc1087a1011b3eeb2cfc1bfe8a121ae6c5c",
    "groesse": 75105658,
    "dateien": 3
   },
   "programm": {
-   "datei": "crashzone-programm-2026.12.19.8.zip",
-   "sha256": "0b70a4279167dbcca2c1a881cc31ee59a4b70188d830a39a1a893c1f568a5853",
-   "groesse": 17031776,
+   "datei": "crashzone-programm-2026.12.20.1.zip",
+   "sha256": "cc4a178ad9e441d239d6b2d1c4aa7bbd9a3d8e4098d432f12c1ed89d954c9ab0",
+   "groesse": 32898231,
    "dateien": 5
   },
   "modelle": {
-   "datei": "crashzone-modelle-2026.12.19.8.zip",
+   "datei": "crashzone-modelle-2026.12.20.1.zip",
    "sha256": "c11758e1c04f7726861f4b59524e53754f9215238153212017ac69e6170e6be0",
    "groesse": 2514570,
    "dateien": 420
   },
   "ton": {
-   "datei": "crashzone-ton-2026.12.19.8.zip",
+   "datei": "crashzone-ton-2026.12.20.1.zip",
    "sha256": "9f9b6a11fb8e3a5fe7eba9304f30c69aa06d762675b02d68cac5bc11b8ea8e57",
    "groesse": 12376623,
    "dateien": 27
