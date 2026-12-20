@@ -1,29 +1,29 @@
 {
  "format": 1,
- "version": "2026.12.20.7",
+ "version": "2026.12.20.8",
  "datum": "20.12.2026",
- "hinweis": "Grafik: scharfer Boden, Wohnhäuser statt Hallen, schlanke Westen, Grafikstufen, Kartenrand",
+ "hinweis": "Verschüttete kommen nach der Befreiung in die Patientenablage, keine eigene Übergabestelle mehr.",
  "pakete": {
   "engine": {
-   "datei": "crashzone-engine-2026.12.20.7.zip",
+   "datei": "crashzone-engine-2026.12.20.8.zip",
    "sha256": "245aa57f5e9a82c6a8d0e359b4c3ef8ea8bd9102d988a822083c931f198ace06",
    "groesse": 75105644,
    "dateien": 3
   },
   "programm": {
-   "datei": "crashzone-programm-2026.12.20.7.zip",
-   "sha256": "a8b82df732296e575c12c3bc56ba0c71abff94f1887fbb4d65cbecc5763645e1",
-   "groesse": 43577925,
+   "datei": "crashzone-programm-2026.12.20.8.zip",
+   "sha256": "f53a166a6288928aacaf5fdf55ea33227ab8b6eeb73a7c39f9eb021e40151131",
+   "groesse": 43576341,
    "dateien": 6
   },
   "modelle": {
-   "datei": "crashzone-modelle-2026.12.20.7.zip",
+   "datei": "crashzone-modelle-2026.12.20.8.zip",
    "sha256": "9e1decf1b30a7fb2a5ca49045afaf249acf350c85174c3a506052551e82109ca",
    "groesse": 3718652,
    "dateien": 508
   },
   "ton": {
-   "datei": "crashzone-ton-2026.12.20.7.zip",
+   "datei": "crashzone-ton-2026.12.20.8.zip",
    "sha256": "9f9b6a11fb8e3a5fe7eba9304f30c69aa06d762675b02d68cac5bc11b8ea8e57",
    "groesse": 12376623,
    "dateien": 27
