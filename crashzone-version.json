@@ -1,29 +1,29 @@
 {
  "format": 1,
- "version": "2026.12.21.1",
+ "version": "2026.12.21.2",
  "datum": "21.12.2026",
- "hinweis": "Gesamtprüfung: aufgeräumter Code, OrgL und LNA nach Fahrzeugart, Dächer für Gebäude mit verwinkeltem Umriss, Editor für jeden Ort verbessert (Wachen, Kliniken, Patientenlagen), Einbahnstraßen realistischer.",
+ "hinweis": "Neu zum Testen: Tablets bekommen die Oberfläche der exe im Browser (http://<Server>:8080/app/?code=<Code>, Link unter „Sitzung“).",
  "pakete": {
   "engine": {
-   "datei": "crashzone-engine-2026.12.21.1.zip",
-   "sha256": "245aa57f5e9a82c6a8d0e359b4c3ef8ea8bd9102d988a822083c931f198ace06",
-   "groesse": 75105644,
-   "dateien": 3
+   "datei": "crashzone-engine-2026.12.21.2.zip",
+   "sha256": "a350deb92bc3d051442e401832e1867fe077653f70dd345e71efd72b28401396",
+   "groesse": 84679663,
+   "dateien": 7
   },
   "programm": {
-   "datei": "crashzone-programm-2026.12.21.1.zip",
-   "sha256": "a599944c65d62587a85c2f0d141fa80f5020748ed72d3f81b8ef522096b5222e",
-   "groesse": 43657092,
-   "dateien": 6
+   "datei": "crashzone-programm-2026.12.21.2.zip",
+   "sha256": "2bb58ff46b536b6ff2e4e9d9d50e5997dad99dc61406214458da34653948e5a6",
+   "groesse": 45053058,
+   "dateien": 11
   },
   "modelle": {
-   "datei": "crashzone-modelle-2026.12.21.1.zip",
+   "datei": "crashzone-modelle-2026.12.21.2.zip",
    "sha256": "69ad252f51d33de831c50bb70e301b3233d683847543c272bb077e1922da9d82",
    "groesse": 3718655,
    "dateien": 508
   },
   "ton": {
-   "datei": "crashzone-ton-2026.12.21.1.zip",
+   "datei": "crashzone-ton-2026.12.21.2.zip",
    "sha256": "9f9b6a11fb8e3a5fe7eba9304f30c69aa06d762675b02d68cac5bc11b8ea8e57",
    "groesse": 12376623,
    "dateien": 27
