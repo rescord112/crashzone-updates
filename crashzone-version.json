@@ -1,29 +1,29 @@
 {
  "format": 1,
- "version": "2026.12.21.2",
+ "version": "2026.12.21.3",
  "datum": "21.12.2026",
- "hinweis": "Neu zum Testen: Tablets bekommen die Oberfläche der exe im Browser (http://<Server>:8080/app/?code=<Code>, Link unter „Sitzung“).",
+ "hinweis": "Neu: Tragetrupps über den ELW anfordern, Nachsichtung für die ganze PAL, Einsatzleitung übergeben, BR passt sich der Straße an, Drehen/Neigen am Tablet mit Doppeltippen und Halten.",
  "pakete": {
   "engine": {
-   "datei": "crashzone-engine-2026.12.21.2.zip",
+   "datei": "crashzone-engine-2026.12.21.3.zip",
    "sha256": "a350deb92bc3d051442e401832e1867fe077653f70dd345e71efd72b28401396",
    "groesse": 84679663,
    "dateien": 7
   },
   "programm": {
-   "datei": "crashzone-programm-2026.12.21.2.zip",
-   "sha256": "2bb58ff46b536b6ff2e4e9d9d50e5997dad99dc61406214458da34653948e5a6",
-   "groesse": 45053058,
+   "datei": "crashzone-programm-2026.12.21.3.zip",
+   "sha256": "eaa7415162c61b77ad56f53f11255365ee8267c2229a315f392a97325425ce8c",
+   "groesse": 45512052,
    "dateien": 11
   },
   "modelle": {
-   "datei": "crashzone-modelle-2026.12.21.2.zip",
+   "datei": "crashzone-modelle-2026.12.21.3.zip",
    "sha256": "69ad252f51d33de831c50bb70e301b3233d683847543c272bb077e1922da9d82",
    "groesse": 3718655,
    "dateien": 508
   },
   "ton": {
-   "datei": "crashzone-ton-2026.12.21.2.zip",
+   "datei": "crashzone-ton-2026.12.21.3.zip",
    "sha256": "9f9b6a11fb8e3a5fe7eba9304f30c69aa06d762675b02d68cac5bc11b8ea8e57",
    "groesse": 12376623,
    "dateien": 27
