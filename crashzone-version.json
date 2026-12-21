@@ -1,29 +1,29 @@
 {
  "format": 1,
- "version": "2026.12.21.5",
+ "version": "2026.12.21.6",
  "datum": "21.12.2026",
- "hinweis": "Neu: Fahrzeuge versetzen und Räume setzen geht jetzt auch in der 3D-Ansicht, ohne Sprung nach 2D.",
+ "hinweis": "Anfahrt steuern: Meldung 1 Minute vor Ankunft, BR für ankommende Fahrzeuge wählen, BR je Zufahrt und Aufstellung (schräg/längs). Gebundene Ärzte sichten nicht nach. Nur eine Einsatzleitung, Übergabe RTM→NEF→OrgL. Fahrtrichtung sichtbar, Lagemeldung-Feld leert sich.",
  "pakete": {
   "engine": {
-   "datei": "crashzone-engine-2026.12.21.5.zip",
+   "datei": "crashzone-engine-2026.12.21.6.zip",
    "sha256": "a350deb92bc3d051442e401832e1867fe077653f70dd345e71efd72b28401396",
    "groesse": 84679663,
    "dateien": 7
   },
   "programm": {
-   "datei": "crashzone-programm-2026.12.21.5.zip",
-   "sha256": "7004e37cc9a146fafef22dd3fa7f6300c3ebcab1a20096e8d0ba65a39a40f98b",
-   "groesse": 45581275,
+   "datei": "crashzone-programm-2026.12.21.6.zip",
+   "sha256": "2a3a798093a2c4bd9d0cce17b748e941066be650adb9c4468dc85eb2510797e1",
+   "groesse": 45595019,
    "dateien": 11
   },
   "modelle": {
-   "datei": "crashzone-modelle-2026.12.21.5.zip",
+   "datei": "crashzone-modelle-2026.12.21.6.zip",
    "sha256": "69ad252f51d33de831c50bb70e301b3233d683847543c272bb077e1922da9d82",
    "groesse": 3718655,
    "dateien": 508
   },
   "ton": {
-   "datei": "crashzone-ton-2026.12.21.5.zip",
+   "datei": "crashzone-ton-2026.12.21.6.zip",
    "sha256": "9f9b6a11fb8e3a5fe7eba9304f30c69aa06d762675b02d68cac5bc11b8ea8e57",
    "groesse": 12376623,
    "dateien": 27
