@@ -1,29 +1,29 @@
 {
  "format": 1,
- "version": "2026.12.22.2",
+ "version": "2026.12.22.3",
  "datum": "22.12.2026",
- "hinweis": "Neue Modelle: Schutt, einsturzgefährdete Teile, Feuer und Gefahrstoff in drei Größen; in der Gasexplosion steht das zerstörte Haus.",
+ "hinweis": "Fenster für Leitstelle, Beamer und Teilnehmer laden sich nach einem Server-Update ab jetzt selbst neu. Diesmal bitte noch einmal F5 drücken.",
  "pakete": {
   "engine": {
-   "datei": "crashzone-engine-2026.12.22.2.zip",
+   "datei": "crashzone-engine-2026.12.22.3.zip",
    "sha256": "a350deb92bc3d051442e401832e1867fe077653f70dd345e71efd72b28401396",
    "groesse": 84679663,
    "dateien": 7
   },
   "programm": {
-   "datei": "crashzone-programm-2026.12.22.2.zip",
-   "sha256": "a7c6b17373ef86f1a9d6e847a75fcf3725fb5a606c98cb67870d898733b93151",
-   "groesse": 45575315,
+   "datei": "crashzone-programm-2026.12.22.3.zip",
+   "sha256": "b9785f31c68f50dc1f687516ee833a26d61fc2d088dec05adb5b3098eb32342c",
+   "groesse": 45577256,
    "dateien": 11
   },
   "modelle": {
-   "datei": "crashzone-modelle-2026.12.22.2.zip",
+   "datei": "crashzone-modelle-2026.12.22.3.zip",
    "sha256": "8481e39a998587cfdc77b9fc11e03efa5c43b51184d2f31ddeb91595f823b807",
    "groesse": 3910174,
    "dateien": 521
   },
   "ton": {
-   "datei": "crashzone-ton-2026.12.22.2.zip",
+   "datei": "crashzone-ton-2026.12.22.3.zip",
    "sha256": "e7a44ba2a2ec713f91208a5ff61a707a405bc29056c94991af4f5f029c1d9593",
    "groesse": 12381136,
    "dateien": 29
