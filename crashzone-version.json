@@ -1,29 +1,29 @@
 {
  "format": 1,
- "version": "2026.12.22.1",
+ "version": "2026.12.22.2",
  "datum": "22.12.2026",
- "hinweis": "Sammel-Update: Regelblätter 4 bis 8 im Spiel (Teilnehmende wählen vor dem Start ein Fahrzeug, Meldungen erst nach Status 5 oder 0), Reizgas im Club als Gefahrstoff, Töne und Sprechtaste jetzt auch im Browser.",
+ "hinweis": "Neue Modelle: Schutt, einsturzgefährdete Teile, Feuer und Gefahrstoff in drei Größen; in der Gasexplosion steht das zerstörte Haus.",
  "pakete": {
   "engine": {
-   "datei": "crashzone-engine-2026.12.22.1.zip",
+   "datei": "crashzone-engine-2026.12.22.2.zip",
    "sha256": "a350deb92bc3d051442e401832e1867fe077653f70dd345e71efd72b28401396",
    "groesse": 84679663,
    "dateien": 7
   },
   "programm": {
-   "datei": "crashzone-programm-2026.12.22.1.zip",
-   "sha256": "2cdd2d1ee5657101badda3caa845d668cc4c1912886b45021082ca507851c46f",
-   "groesse": 45573092,
+   "datei": "crashzone-programm-2026.12.22.2.zip",
+   "sha256": "a7c6b17373ef86f1a9d6e847a75fcf3725fb5a606c98cb67870d898733b93151",
+   "groesse": 45575315,
    "dateien": 11
   },
   "modelle": {
-   "datei": "crashzone-modelle-2026.12.22.1.zip",
-   "sha256": "69ad252f51d33de831c50bb70e301b3233d683847543c272bb077e1922da9d82",
-   "groesse": 3718655,
-   "dateien": 508
+   "datei": "crashzone-modelle-2026.12.22.2.zip",
+   "sha256": "8481e39a998587cfdc77b9fc11e03efa5c43b51184d2f31ddeb91595f823b807",
+   "groesse": 3910174,
+   "dateien": 521
   },
   "ton": {
-   "datei": "crashzone-ton-2026.12.22.1.zip",
+   "datei": "crashzone-ton-2026.12.22.2.zip",
    "sha256": "e7a44ba2a2ec713f91208a5ff61a707a405bc29056c94991af4f5f029c1d9593",
    "groesse": 12381136,
    "dateien": 29
