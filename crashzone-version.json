@@ -1,29 +1,29 @@
 {
  "format": 1,
- "version": "2026.12.23.1",
+ "version": "2026.12.23.2",
  "datum": "23.12.2026",
- "hinweis": "Sammel-Update: Wasserversorgung (Feuerwehr löscht mit Tankwasser, legt Schlauch vom Hydranten, sonst kommt ein Wechsellader; zum Ausprobieren ein Feuer setzen), Szenario-Editor (Hydranten, Wachen, Kliniken von Hand, Szenarien wieder öffnen, Gefahren setzen, 3D-Umgebung), 3D lädt im Hintergrund.",
+ "hinweis": "Sammel-Update: Patienten per Klick ins Leere abwählen, Trupps zu Fuß anklicken und führen, SK IV und SK V mit Versterben ohne Versorgung (Spielleitung kann es abschalten), Totenablage, Bestatter, Leichenwagen, Bodybags und Sichtschutz in 3D, dazu weitere Korrekturen.",
  "pakete": {
   "engine": {
-   "datei": "crashzone-engine-2026.12.23.1.zip",
+   "datei": "crashzone-engine-2026.12.23.2.zip",
    "sha256": "a350deb92bc3d051442e401832e1867fe077653f70dd345e71efd72b28401396",
    "groesse": 84679663,
    "dateien": 7
   },
   "programm": {
-   "datei": "crashzone-programm-2026.12.23.1.zip",
-   "sha256": "3152cc830282dac67239a9024e25c5e398bb012a417bd6098f1dca72bf927f6d",
-   "groesse": 45737961,
+   "datei": "crashzone-programm-2026.12.23.2.zip",
+   "sha256": "868d79fde650ade867548fe796d0ec625c211b280d249fa7f5247d9b74982f10",
+   "groesse": 46058975,
    "dateien": 11
   },
   "modelle": {
-   "datei": "crashzone-modelle-2026.12.23.1.zip",
-   "sha256": "8481e39a998587cfdc77b9fc11e03efa5c43b51184d2f31ddeb91595f823b807",
-   "groesse": 3910174,
-   "dateien": 521
+   "datei": "crashzone-modelle-2026.12.23.2.zip",
+   "sha256": "e3ea1bd929347fdffe170a3a27ed7ef58f99937a4839c5449d98fecb2580679b",
+   "groesse": 4241023,
+   "dateien": 558
   },
   "ton": {
-   "datei": "crashzone-ton-2026.12.23.1.zip",
+   "datei": "crashzone-ton-2026.12.23.2.zip",
    "sha256": "e7a44ba2a2ec713f91208a5ff61a707a405bc29056c94991af4f5f029c1d9593",
    "groesse": 12381136,
    "dateien": 29
