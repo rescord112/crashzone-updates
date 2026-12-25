@@ -1,29 +1,29 @@
 {
  "format": 1,
- "version": "2026.12.23.3",
- "datum": "23.12.2026",
- "hinweis": "Korrektur: Browser-Fenster blieben nach 2026.12.23.2 grau. Jetzt laufen Leitstelle, Beamer und Teilnehmer im Browser wieder.",
+ "version": "2026.12.25.1",
+ "datum": "25.12.2026",
+ "hinweis": "Sammel-Update: Korrekturen aus vielen automatischen Durchläufen (Fahrzeuge bleiben nicht mehr an der Polizeisperre oder im Bereitstellungsraum hängen) und weitere Verbesserungen.",
  "pakete": {
   "engine": {
-   "datei": "crashzone-engine-2026.12.23.3.zip",
+   "datei": "crashzone-engine-2026.12.25.1.zip",
    "sha256": "a350deb92bc3d051442e401832e1867fe077653f70dd345e71efd72b28401396",
    "groesse": 84679663,
    "dateien": 7
   },
   "programm": {
-   "datei": "crashzone-programm-2026.12.23.3.zip",
-   "sha256": "2251a8df5d7eec6b336bce5bab088d8271ee74b663689b5a1abdbc5f71c9789f",
-   "groesse": 46053965,
+   "datei": "crashzone-programm-2026.12.25.1.zip",
+   "sha256": "db60f6b1e4cbb91d58775043b1225d555db7ce0a3bbf133aa342d7455e1fab3f",
+   "groesse": 50046033,
    "dateien": 11
   },
   "modelle": {
-   "datei": "crashzone-modelle-2026.12.23.3.zip",
+   "datei": "crashzone-modelle-2026.12.25.1.zip",
    "sha256": "e3ea1bd929347fdffe170a3a27ed7ef58f99937a4839c5449d98fecb2580679b",
    "groesse": 4241023,
    "dateien": 558
   },
   "ton": {
-   "datei": "crashzone-ton-2026.12.23.3.zip",
+   "datei": "crashzone-ton-2026.12.25.1.zip",
    "sha256": "e7a44ba2a2ec713f91208a5ff61a707a405bc29056c94991af4f5f029c1d9593",
    "groesse": 12381136,
    "dateien": 29
