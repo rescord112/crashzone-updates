@@ -1,29 +1,29 @@
 {
  "format": 1,
- "version": "2026.12.25.2",
- "datum": "25.12.2026",
- "hinweis": "Sammel-Update: einheitliche Oberfläche (Leiste links, Karte groß), Strecken aus dem echten Straßennetz, Verkehr und Stau, fünf neue Großschadenslagen, automatische Sichtung durch die Spielleitung, Betreuung einzeln nachfordern, Fahrzeuge fahren um liegende Patienten herum, Korrekturen aus vielen Durchläufen.",
+ "version": "2026.12.26.1",
+ "datum": "26.12.2026",
+ "hinweis": "Sammel-Update: Meldungen oben als Stapel, Hinweis wartet auf Notarzt, Streifenwagen parkt am Rand, volle Kliniken dürfen überbelegt werden, bessere Umwege, Ortung und Rettungshunde melden sich per Funk, beim Versetzen holt nur der Fahrer das Fahrzeug.",
  "pakete": {
   "engine": {
-   "datei": "crashzone-engine-2026.12.25.2.zip",
+   "datei": "crashzone-engine-2026.12.26.1.zip",
    "sha256": "a350deb92bc3d051442e401832e1867fe077653f70dd345e71efd72b28401396",
    "groesse": 84679663,
    "dateien": 7
   },
   "programm": {
-   "datei": "crashzone-programm-2026.12.25.2.zip",
-   "sha256": "b9e3b94e715225aac0bc1279d84c8ae00b548234cb9c9c40c849f652b06c8322",
-   "groesse": 90203402,
+   "datei": "crashzone-programm-2026.12.26.1.zip",
+   "sha256": "dcb18094662df790c2a43bd121be36dca28642bda736913563015fc738509851",
+   "groesse": 90230137,
    "dateien": 11
   },
   "modelle": {
-   "datei": "crashzone-modelle-2026.12.25.2.zip",
+   "datei": "crashzone-modelle-2026.12.26.1.zip",
    "sha256": "5eabc9422fbb2c790042ed5323b7c7731c69e5f9b3ed6889983cb75bbb51485c",
    "groesse": 4530271,
    "dateien": 578
   },
   "ton": {
-   "datei": "crashzone-ton-2026.12.25.2.zip",
+   "datei": "crashzone-ton-2026.12.26.1.zip",
    "sha256": "e7a44ba2a2ec713f91208a5ff61a707a405bc29056c94991af4f5f029c1d9593",
    "groesse": 12381136,
    "dateien": 29
