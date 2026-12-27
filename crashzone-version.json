@@ -1,29 +1,29 @@
 {
  "format": 1,
- "version": "2026.12.27.2",
+ "version": "2026.12.27.3",
  "datum": "27.12.2026",
- "hinweis": "Testversion bis einschließlich 11.01.2027, danach startet sie nicht mehr (Felix: 15 Tage ohne Verlängerung). Neu: Leistungstest auf dem Startbildschirm, am Tablet unter http://<Server>:8080/leistungstest. Er misst alle Grafikstufen und empfiehlt eine. Außerdem: Zurück ins Hauptmenü in der exe, Szenario in der Server-Konsole wechseln, Kartenausschnitt bleibt beim Wechsel 2D/3D/Lagetafel, schnellere Anfahrt bis zum Halteplatz.",
+ "hinweis": "Testversion bis einschließlich 11.01.2027. Neu: Regen mit Pfützen und grauem Himmel, Tageszeiten (tief stehende Sonne, Dämmerung, Nacht), Bäume im Wind, Kontaktschatten, Oberflächen und Blaulichtschein auch in Niedrig und Mittel, planare Spiegelung in Ultra. Raum als Ziel beim Versetzen, Fehlermeldungen als fertige ZIP zum Hochladen (Menü ⋯). Leistungstest speichert nach jeder Stufe und lässt sich fortsetzen. Repariert: Serverstart unter Windows (auch Klick auf CrashzoneServer.exe).",
  "pakete": {
   "engine": {
-   "datei": "crashzone-engine-2026.12.27.2.zip",
+   "datei": "crashzone-engine-2026.12.27.3.zip",
    "sha256": "a350deb92bc3d051442e401832e1867fe077653f70dd345e71efd72b28401396",
    "groesse": 84679663,
    "dateien": 7
   },
   "programm": {
-   "datei": "crashzone-programm-2026.12.27.2.zip",
-   "sha256": "d79356333082ae26308c288554f2d72c4aec6c5183b836819473cf8179368b07",
-   "groesse": 61502677,
+   "datei": "crashzone-programm-2026.12.27.3.zip",
+   "sha256": "1048c382bb18e71d00c74180e21478c1a8d7b282c1ef2366774f4d5d030512f8",
+   "groesse": 61535460,
    "dateien": 11
   },
   "modelle": {
-   "datei": "crashzone-modelle-2026.12.27.2.zip",
+   "datei": "crashzone-modelle-2026.12.27.3.zip",
    "sha256": "5eabc9422fbb2c790042ed5323b7c7731c69e5f9b3ed6889983cb75bbb51485c",
    "groesse": 4530271,
    "dateien": 578
   },
   "ton": {
-   "datei": "crashzone-ton-2026.12.27.2.zip",
+   "datei": "crashzone-ton-2026.12.27.3.zip",
    "sha256": "e7a44ba2a2ec713f91208a5ff61a707a405bc29056c94991af4f5f029c1d9593",
    "groesse": 12381136,
    "dateien": 29
