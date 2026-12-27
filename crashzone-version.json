@@ -1,29 +1,29 @@
 {
  "format": 1,
- "version": "2026.12.27.4",
+ "version": "2026.12.27.5",
  "datum": "27.12.2026",
- "hinweis": "Testversion bis einschließlich 11.01.2027. Neu: 3D läuft auf Tablets und in den Stufen Niedrig und Mittel flüssiger, weil viele Einzelteile zusammen gezeichnet werden. Lagekarte und Lagetafel laufen beim Verschieben und Zoomen deutlich flüssiger. Das Ergebnis des Leistungstests lässt sich jetzt auch am Tablet kopieren.",
+ "hinweis": "Neu: Zeitleiste unten, jedes Rettungsdienstfahrzeug vor dem Start wählbar, Marker auf allen Geräten, eindeutige Namen, Stau in 3D, gegliederte Fenster links, LNA und OrgL leiten gemeinsam. Fahrzeuge setzen zurück und wenden in Zügen, Trupps gehen um geparkte Fahrzeuge herum. Bei vollem Bereitstellungsraum stellen sich Fahrzeuge dahinter an, Grüne gehen selbst zur PAL, die Einsatzleitung kann Tragetrupps Patienten zuweisen, die Polizei meldet einen Stau nur einmal. Technische Rettung sichtbar. Kurze Einführung beim ersten Beitritt, kleine ‚?‘ neben den Überschriften erklären die Regeln. 3D stockt auf Tablets beim Zoomen nicht mehr. Wichtig: Server und alle Geräte auf dieselbe Version bringen. Testversion läuft bis 11.01.2027.",
  "pakete": {
   "engine": {
-   "datei": "crashzone-engine-2026.12.27.4.zip",
+   "datei": "crashzone-engine-2026.12.27.5.zip",
    "sha256": "a350deb92bc3d051442e401832e1867fe077653f70dd345e71efd72b28401396",
    "groesse": 84679663,
    "dateien": 7
   },
   "programm": {
-   "datei": "crashzone-programm-2026.12.27.4.zip",
-   "sha256": "e7ba16aaf0d0ca646bbf820f800cc3d533f7ebb119f4139875bf9226ef1a90a6",
-   "groesse": 61558224,
+   "datei": "crashzone-programm-2026.12.27.5.zip",
+   "sha256": "e082efb5963dd08dae5daa0c8c86a773b6b081544918dbb1cbc2b7a00748b5cf",
+   "groesse": 61853715,
    "dateien": 11
   },
   "modelle": {
-   "datei": "crashzone-modelle-2026.12.27.4.zip",
-   "sha256": "5eabc9422fbb2c790042ed5323b7c7731c69e5f9b3ed6889983cb75bbb51485c",
-   "groesse": 4530271,
-   "dateien": 578
+   "datei": "crashzone-modelle-2026.12.27.5.zip",
+   "sha256": "9d2c647fe6bf9f0465c780ad9dfd813c102ca26052618a8a196dd01d2a021259",
+   "groesse": 4546633,
+   "dateien": 582
   },
   "ton": {
-   "datei": "crashzone-ton-2026.12.27.4.zip",
+   "datei": "crashzone-ton-2026.12.27.5.zip",
    "sha256": "e7a44ba2a2ec713f91208a5ff61a707a405bc29056c94991af4f5f029c1d9593",
    "groesse": 12381136,
    "dateien": 29
