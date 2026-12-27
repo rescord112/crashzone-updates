@@ -2,7 +2,7 @@
  "format": 1,
  "version": "2026.12.27.3",
  "datum": "27.12.2026",
- "hinweis": "Testversion bis einschließlich 11.01.2027. Neu: Regen mit Pfützen und grauem Himmel, Tageszeiten (tief stehende Sonne, Dämmerung, Nacht), Bäume im Wind, Kontaktschatten, Oberflächen und Blaulichtschein auch in Niedrig und Mittel, planare Spiegelung in Ultra. Raum als Ziel beim Versetzen, Fehlermeldungen als fertige ZIP zum Hochladen (Menü ⋯). Repariert: Serverstart unter Windows (auch Klick auf CrashzoneServer.exe).",
+ "hinweis": "Testversion bis einschließlich 11.01.2027. Neu: Regen mit Pfützen und grauem Himmel, Tageszeiten (tief stehende Sonne, Dämmerung, Nacht), Bäume im Wind, Kontaktschatten, Oberflächen und Blaulichtschein auch in Niedrig und Mittel, planare Spiegelung in Ultra. Raum als Ziel beim Versetzen, Fehlermeldungen als fertige ZIP zum Hochladen (Menü ⋯). Leistungstest speichert nach jeder Stufe und lässt sich fortsetzen. Repariert: Serverstart unter Windows (auch Klick auf CrashzoneServer.exe).",
  "pakete": {
   "engine": {
    "datei": "crashzone-engine-2026.12.27.3.zip",
@@ -12,8 +12,8 @@
   },
   "programm": {
    "datei": "crashzone-programm-2026.12.27.3.zip",
-   "sha256": "55e124430c707db24bc7b15d7e2c8e052bf344448369b3678c0d3bad6f528522",
-   "groesse": 61534368,
+   "sha256": "1048c382bb18e71d00c74180e21478c1a8d7b282c1ef2366774f4d5d030512f8",
+   "groesse": 61535460,
    "dateien": 11
   },
   "modelle": {
