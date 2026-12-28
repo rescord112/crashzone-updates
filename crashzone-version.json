@@ -1,29 +1,29 @@
 {
  "format": 1,
- "version": "2026.12.28.2",
+ "version": "2026.12.28.3",
  "datum": "28.12.2026",
- "hinweis": "Neu: Ultra-Grafik mit feineren Fahrzeugen und Einsatzkräften, freiwillig über „Ultra-Grafik laden“ (rund 70 MB). Schatten am Boden und in Ecken, Laternen leuchten, Ampeln schalten, mehr Verkehrsschilder, keine schwebenden Fußwege mehr. Vorsichtung wahlweise nach mSTaRT oder PRIOR. Zweite Transportlinie von der PAL zu BHP und BTP nach der ärztlichen Sichtung. Betreuungsschlüssel für Unverletzte am BTP. Server und alle Geräte auf dieselbe Version bringen. Testversion läuft bis 11.01.2027.",
+ "hinweis": "Neu: Crashzone-Launcher lädt das Spiel und hält es aktuell, Spieldateien sind geschützt. Aufstellung an HP und BR, durchsichtige Zelte, Blaulicht, Ultra-Grafik ohne manuellen Neustart. Server und alle Geräte auf dieselbe Version bringen. Testversion läuft bis 11.01.2027.",
  "pakete": {
   "engine": {
-   "datei": "crashzone-engine-2026.12.28.2.zip",
-   "sha256": "a350deb92bc3d051442e401832e1867fe077653f70dd345e71efd72b28401396",
-   "groesse": 84679663,
+   "datei": "crashzone-engine-2026.12.28.3.zip",
+   "sha256": "bb4169f45a17b157dd55c9aa42560aac7c26f2f5aa74d605f92f34587822a28d",
+   "groesse": 81737837,
    "dateien": 7
   },
   "programm": {
-   "datei": "crashzone-programm-2026.12.28.2.zip",
-   "sha256": "94610cc57fbb2ce0553692221758116d81afcfd14551676617101746ad834c91",
-   "groesse": 62355708,
-   "dateien": 11
+   "datei": "crashzone-programm-2026.12.28.3.zip",
+   "sha256": "5a15347e0ca4e39bfcd10869427cddd52c40305250cbfab5199bee417d1b162f",
+   "groesse": 63170954,
+   "dateien": 12
   },
   "modelle": {
-   "datei": "crashzone-modelle-2026.12.28.2.zip",
-   "sha256": "99e5fd0de19da727501eefeeb5a9a1f1808a3a24a729aedc8009edd81104735b",
-   "groesse": 4572982,
-   "dateien": 590
+   "datei": "crashzone-modelle-2026.12.28.3.zip",
+   "sha256": "5e7d581d5412e243c8e083022d074a3ad975b449973be8465ab89d08fe76746d",
+   "groesse": 4893629,
+   "dateien": 1
   },
   "ton": {
-   "datei": "crashzone-ton-2026.12.28.2.zip",
+   "datei": "crashzone-ton-2026.12.28.3.zip",
    "sha256": "e7a44ba2a2ec713f91208a5ff61a707a405bc29056c94991af4f5f029c1d9593",
    "groesse": 12381136,
    "dateien": 29
@@ -31,10 +31,10 @@
  },
  "zusatz": {
   "ultra": {
-   "datei": "crashzone-ultra-2026.12.28.2.zip",
-   "sha256": "5032ae8c7cb260ff23f71f3bb09108116b7bb650bb0950003fa2cba35ce26018",
-   "groesse": 70059248,
-   "dateien": 82
+   "datei": "crashzone-ultra-2026.12.28.3.zip",
+   "sha256": "476d1778317aaa32c53f3d33697831dd5e061de40d472911a82e685ee840a6ba",
+   "groesse": 79816617,
+   "dateien": 1
   }
  }
 }
