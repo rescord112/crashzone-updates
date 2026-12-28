@@ -1,29 +1,29 @@
 {
  "format": 1,
- "version": "2026.12.27.5",
- "datum": "27.12.2026",
- "hinweis": "Neu: Zeitleiste unten, jedes Rettungsdienstfahrzeug vor dem Start wählbar, Marker auf allen Geräten, eindeutige Namen, Stau in 3D, gegliederte Fenster links, LNA und OrgL leiten gemeinsam. Fahrzeuge setzen zurück und wenden in Zügen, Trupps gehen um geparkte Fahrzeuge herum. Bei vollem Bereitstellungsraum stellen sich Fahrzeuge dahinter an, Grüne gehen selbst zur PAL, die Einsatzleitung kann Tragetrupps Patienten zuweisen, die Polizei meldet einen Stau nur einmal. Technische Rettung sichtbar. Kurze Einführung beim ersten Beitritt, kleine ‚?‘ neben den Überschriften erklären die Regeln. 3D stockt auf Tablets beim Zoomen nicht mehr. Wichtig: Server und alle Geräte auf dieselbe Version bringen. Testversion läuft bis 11.01.2027.",
+ "version": "2026.12.28.1",
+ "datum": "28.12.2026",
+ "hinweis": "Neu: Bedienung mit Popups, Rechtsklick und Funk unten rechts. Meldungen oben auf Wichtiges reduziert. Personalübersicht für PAL, BHP und BTP, Patienten in den Zelten. Für jeden Raum lässt sich ein Abschnittsleiter benennen, der AL BR schickt Rettungsmittel zu HP, PAL oder BHP. Transportreihenfolge als Klemmbrett unter „Transport“. Funksprüche der Sprechtaste als Text im Protokoll. Marker sofort setzen, Notiz danach. ITW als eigene Fahrzeugart. Fahrzeuge fahren nach Lage statt mit festem Tempo. Sitzungscode bleibt in der Kopfleiste, Update-Knopf im Menü. Server und alle Geräte auf dieselbe Version bringen. Testversion läuft bis 11.01.2027.",
  "pakete": {
   "engine": {
-   "datei": "crashzone-engine-2026.12.27.5.zip",
+   "datei": "crashzone-engine-2026.12.28.1.zip",
    "sha256": "a350deb92bc3d051442e401832e1867fe077653f70dd345e71efd72b28401396",
    "groesse": 84679663,
    "dateien": 7
   },
   "programm": {
-   "datei": "crashzone-programm-2026.12.27.5.zip",
-   "sha256": "e082efb5963dd08dae5daa0c8c86a773b6b081544918dbb1cbc2b7a00748b5cf",
-   "groesse": 61853715,
+   "datei": "crashzone-programm-2026.12.28.1.zip",
+   "sha256": "ed0bd53e02e3e9d4774f06d9e6f54bc50607d908ef0fbd71d164c56da72dc6bc",
+   "groesse": 62109157,
    "dateien": 11
   },
   "modelle": {
-   "datei": "crashzone-modelle-2026.12.27.5.zip",
+   "datei": "crashzone-modelle-2026.12.28.1.zip",
    "sha256": "9d2c647fe6bf9f0465c780ad9dfd813c102ca26052618a8a196dd01d2a021259",
    "groesse": 4546633,
    "dateien": 582
   },
   "ton": {
-   "datei": "crashzone-ton-2026.12.27.5.zip",
+   "datei": "crashzone-ton-2026.12.28.1.zip",
    "sha256": "e7a44ba2a2ec713f91208a5ff61a707a405bc29056c94991af4f5f029c1d9593",
    "groesse": 12381136,
    "dateien": 29
